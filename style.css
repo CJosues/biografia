@@ -1,0 +1,36 @@
+body {
+  background-color: #fdfdfd;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Tarjetas personalizadas */
+.custom-card {
+  border: 1px solid #cccccc;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+.custom-card:hover {
+  transform: scale(1.02);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Títulos personalizados */
+.card-title {
+  color: #006699;
+}
+
+/* Hover en imágenes */
+.img-hover:hover {
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+/* Estilo al primer elemento de la lista */
+ul li:first-child {
+  background-color: #e3f2fd;
+}
+
+/* Estilo al tercer elemento */
+ul li:nth-child(3) {
+  font-weight: bold;
+}
